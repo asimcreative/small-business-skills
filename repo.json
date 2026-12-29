@@ -1,0 +1,85 @@
+{
+  "name": "small-business-skills",
+  "title": "Small Business Skills",
+  "headline": "running a small business: product pricing, cash flow, bookkeeping, unpaid invoices, suppliers and stock",
+  "description": "Small business agent skills: pricing, cash flow, invoices, stock, KPIs",
+  "intro": "Small Business Skills is a free, open-source collection of 17 agent skills for small business owners and freelancers: product pricing, hourly rates, break-even, a 13-week cash flow forecast, overdue invoices, bookkeeping, supplier quotes and negotiation, inventory reorder points, hiring costs, owner pay and a weekly KPI scorecard. Each skill is a SKILL.md file that teaches an agent the questions to ask, the formulas, the traps and the checks for one business task, with worked examples. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "audience": "For owners of shops, cafes, trades, studios, online stores and one-person service businesses who do their own numbers, and for the people who help them. You get skills that price a product or an hour from real costs, show when cash will run short and what to do first, turn late invoices into a calm follow-up process, compare suppliers on landed cost instead of quote price, set reorder points, and build simple routines for books, procedures and deadlines. The skills explain and calculate; they never move money, send messages or sign anything without your OK.",
+  "notice": "These skills are for education and planning. They are not financial, tax or legal advice. Tax rates, payroll rules, filing dates and consumer and employment law differ by country and change over time; check official sources and confirm important decisions with a qualified accountant or adviser.",
+  "accent": "#1f4d3a",
+  "category": "productivity",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "small-business",
+    "small-business-tools",
+    "pricing",
+    "cash-flow",
+    "cash-flow-forecast",
+    "bookkeeping",
+    "accounting",
+    "break-even-analysis",
+    "inventory-management",
+    "invoicing",
+    "supplier-management",
+    "kpi-dashboard",
+    "standard-operating-procedures",
+    "freelance",
+    "entrepreneurship"
+  ],
+  "tryFirst": [
+    {
+      "problem": "I don't know what to charge for my product.",
+      "skill": "product-pricing-calculator"
+    },
+    {
+      "problem": "How much should I charge per hour as a freelancer?",
+      "skill": "service-rate-calculator"
+    },
+    {
+      "problem": "I'm making a profit but I'm always short of cash.",
+      "skill": "cash-flow-forecast"
+    },
+    {
+      "problem": "A client is 45 days late paying and I don't want to lose them.",
+      "skill": "overdue-invoice-follow-up"
+    },
+    {
+      "problem": "My costs went up and I need to raise prices without losing everyone.",
+      "skill": "price-increase-plan"
+    },
+    {
+      "problem": "Which supplier is really cheaper once shipping and duties are in?",
+      "skill": "supplier-quote-comparison"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between margin and markup?",
+      "a": "Markup is profit as a share of cost; margin is profit as a share of the selling price. An item that costs 10 and sells for 15 has a 50% markup but only a 33% margin, so mixing them up leads to prices that are lower than intended."
+    },
+    {
+      "q": "How do I calculate my break-even point?",
+      "a": "Divide monthly fixed costs by the contribution each sale leaves after its variable costs. Include the owner's own pay in fixed costs, then convert the answer to a daily or weekly figure so it can be checked against real trading."
+    },
+    {
+      "q": "Why does my business show a profit but have no cash?",
+      "a": "Profit counts sales when they are made, while cash arrives when customers pay. Late payers, stock bought ahead of sales, loan repayments, tax bills and owner drawings all take cash without showing as a loss, which a week-by-week cash flow forecast makes visible."
+    },
+    {
+      "q": "How much should I pay myself as a small business owner?",
+      "a": "Start from average monthly profit, take off a tax reserve your accountant confirms, loan repayments and a top-up to a cash buffer, and pay yourself a steady amount from what is left. How owner pay is taxed depends on your country and business structure, so confirm the method with an accountant."
+    },
+    {
+      "q": "What numbers should a small business track every week?",
+      "a": "Five to ten numbers are enough: cash in the bank, money owed to you, sales, gross margin and a few leading numbers such as enquiries, quotes sent or bookings for next week. Write a clear definition for each so it is counted the same way every week."
+    },
+    {
+      "q": "How much should I charge per hour as a freelancer?",
+      "a": "Add up the yearly pay you need, business overheads, a tax reserve your accountant confirms and a profit margin, then divide by the hours you will really bill, not 52 weeks of 40 hours. Admin, sales calls, travel, holidays and sick days all take hours you cannot bill, so track your time for two weeks before trusting the figure."
+    }
+  ]
+}

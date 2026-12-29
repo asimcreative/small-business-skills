@@ -1,0 +1,21 @@
+{
+  "name": "small-business-skills",
+  "description": "Running a small business: product pricing, cash flow, bookkeeping, unpaid invoices, suppliers and stock. 17 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/small-business-skills/",
+  "repository": "https://github.com/asimcreative/small-business-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "small-business",
+    "small-business-tools",
+    "pricing"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "small-business-skills",
+  "description": "Running a small business: product pricing, cash flow, bookkeeping, unpaid invoices, suppliers and stock. 17 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "small-business-skills",
+      "source": "./",
+      "description": "Running a small business: product pricing, cash flow, bookkeeping, unpaid invoices, suppliers and stock. 17 skills.",
+      "category": "productivity"
+    }
+  ]
+}
