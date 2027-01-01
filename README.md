@@ -6,6 +6,8 @@
 
 **[Browse and search the skills on the website](https://asimcreative.github.io/small-business-skills/)**
 
+If these skills save you time, a ⭐ star on GitHub helps other people find them.
+
 > **Note:** These skills are for education and planning. They are not financial, tax or legal advice. Tax rates, payroll rules, filing dates and consumer and employment law differ by country and change over time; check official sources and confirm important decisions with a qualified accountant or adviser.
 
 ## Install
